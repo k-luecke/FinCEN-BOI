@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-11-28T17:47:54.047914+00:00 from committed inventory + manifest.
+Generated 2026-11-29T18:15:46.372326+00:00 from committed inventory + manifest.
 
 **Reading this table:** a host at the sitemap cap (5000 URLs/host) is bounded by *discovery budget*, not by the end of its collection — those rows are a first slice. Archive size is never a proxy for share-of-BOI preserved: the CTA-filed database is confidential and not publicly downloadable.
 
@@ -31,7 +31,7 @@ Generated 2026-11-28T17:47:54.047914+00:00 from committed inventory + manifest.
 | www.fincen.gov | 6,278 | 8,262 | 7,574 | 0 | 7,574 | YES — sitemap cap 5000/host | 981,433,036 | 31,574 | 420,635 |
 | www.gao.gov | 0 | 7,729 | 7,673 | 51 | 7,622 | no | 6,715,026,588 | 93,970 | 5,030,953 |
 | www.govinfo.gov | 507 | 18,335 | 18,316 | 0 | 18,316 | no | 16,423,861,542 | 45,656 | 1,023,136 |
-| www.justice.gov | 5,012 | 5,797 | 5,789 | 4,366 | 1,423 | YES — sitemap cap 5000/host | 193,136,900 | 2,520 | 101,596 |
+| www.justice.gov | 5,012 | 5,797 | 5,789 | 4,366 | 1,423 | YES — sitemap cap 5000/host | 193,136,906 | 2,520 | 101,596 |
 | www.ncua.gov | 0 | 6 | 6 | 0 | 6 | no | 1,140,089 | 73,871 | 591,447 |
 | www.occ.gov | 5,264 | 15,711 | 15,688 | 0 | 15,688 | YES — sitemap cap 5000/host | 3,317,984,697 | 60,504 | 865,012 |
 | www.sec.gov | 5,002 | 25,010 | 24,962 | 166 | 24,796 | YES — sitemap cap 5000/host | 12,125,044,306 | 56,093 | 742,776 |

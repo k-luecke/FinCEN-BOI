@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:47:54.047914+00:00",
+  "generated_at": "2026-11-29T18:15:46.372326+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136900,
+      "bytes": 193136906,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
