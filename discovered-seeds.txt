@@ -6971,6 +6971,7 @@ https://home.treasury.gov/news/press-releases/sb0696|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0697|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0698|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0699|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0700|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -13200,6 +13201,7 @@ https://ncua.gov/files/oig/semiannual-report-congress-sept-2022.pdf|GOV-PUBLIC|n
 https://ncua.gov/files/oig/semiannual-report-congress-sept-2023.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/oig/semiannual-report-congress-sept-2024.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf|GOV-PUBLIC|ncua.gov
+https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/oig/semiannual-report-to-congress-sept-2017.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/operating-fund-financial-highlights/operating-fund-audit-report-april-2019.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/operating-fund-financial-highlights/operating-fund-audit-report-april-2020.pdf|GOV-PUBLIC|ncua.gov
@@ -27552,6 +27554,8 @@ https://vault.fbi.gov/national-security-branch-statement-of-authorities-and-resp
 https://vault.fbi.gov/national-socialist-party-of-america/national-socialist-party-of-america-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/neal-falls/neal-falls-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/neil-armstrong/Neil%20Armstrong%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/neil-goldschmidt/neil-goldschmidt-part-01/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/neil-goldschmidt/neil-goldschmidt-part-02-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/nellie-jackson/Nellie%20Jackson%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/nelson-mandela/Nelson%20Mandela%20Part%2001/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/nelson-mandela/Nelson%20Mandela%20Part%2002/view|GOV-PUBLIC|vault.fbi.gov
@@ -30087,6 +30091,7 @@ https://www.fdic.gov/bank-failures/failed-bank-list/pulaski-savings-bank|GOV-PUB
 https://www.fdic.gov/bank-failures/failed-bank-list/santa-anna-national-bank|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/bank-failures/failed-bank-list/small-business-bank|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/bank-failures/failed-bank-list/tioga-franklin-savings-bank|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/bank/analytical/fintech|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/banker-resource-center|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/careers|GOV-PUBLIC|www.fdic.gov
@@ -34058,6 +34063,9 @@ https://www.fdic.gov/node/133081|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133146|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133161|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133166|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/node/133181|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/node/133216|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/node/133226|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26481|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26486|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26491|GOV-PUBLIC|www.fdic.gov
@@ -47851,6 +47859,8 @@ https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-56.html|GOV-PUBL
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-57.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-58.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-58a.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-6.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-7.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html|GOV-PUBLIC|www.occ.gov
@@ -49571,6 +49581,8 @@ https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-96.html|GOV-PU
 https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-99.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-100.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-100.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-105a.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-14.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-14a.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-16.html|GOV-PUBLIC|www.occ.gov
@@ -49608,6 +49620,9 @@ https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-10.html|GOV-PU
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-101.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-102.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-102a.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-103.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-11.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-12.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-13.html|GOV-PUBLIC|www.occ.gov
@@ -49826,6 +49841,8 @@ https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/
 https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/2026-dfast14a-reporting-instructions.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/2026-dfast14a-technical-instructions.zip|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/2026-dfast14a-templates.zip|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/2027-dfast14a-proposed-reporting-instructions.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/2027-dfast14a-proposed-reporting-templates.zip|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/dfast-2020-scenarios.zip|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/dfast-2020-technical-instructions.zip|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/forms/dodd-frank-act-stress-test/dfast-2021-scenarios.zip|GOV-PUBLIC|www.occ.gov
@@ -50960,6 +50977,7 @@ https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1394.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1395.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1396.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1397.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1189.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1191.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1192.pdf|GOV-PUBLIC|www.occ.gov
