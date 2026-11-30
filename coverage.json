@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:15:46.372326+00:00",
+  "generated_at": "2026-11-30T22:53:16.161299+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,13 +73,13 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9843,
+      "urls_discovered": 9844,
       "urls_attempted": 12386,
       "urls_archived": 12328,
       "non_content_captures": 0,
       "urls_with_content": 12328,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3158769118,
+      "bytes": 3158769120,
       "median_object_bytes": 108782,
       "p95_object_bytes": 392314,
       "known_bulk_gaps": []
@@ -112,7 +112,7 @@
     },
     {
       "host": "ncua.gov",
-      "urls_discovered": 9512,
+      "urls_discovered": 9513,
       "urls_attempted": 9828,
       "urls_archived": 9825,
       "non_content_captures": 0,
@@ -157,7 +157,7 @@
       "non_content_captures": 0,
       "urls_with_content": 16961,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 1169368395,
+      "bytes": 1169368350,
       "median_object_bytes": 60377,
       "p95_object_bytes": 68003,
       "known_bulk_gaps": []
@@ -177,7 +177,7 @@
     },
     {
       "host": "vault.fbi.gov",
-      "urls_discovered": 5470,
+      "urls_discovered": 5472,
       "urls_attempted": 10031,
       "urls_archived": 10029,
       "non_content_captures": 0,
@@ -218,7 +218,7 @@
     },
     {
       "host": "www.fdic.gov",
-      "urls_discovered": 5080,
+      "urls_discovered": 5084,
       "urls_attempted": 17156,
       "urls_archived": 17152,
       "non_content_captures": 0,
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136906,
+      "bytes": 193137028,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
@@ -341,7 +341,7 @@
     },
     {
       "host": "www.occ.gov",
-      "urls_discovered": 5264,
+      "urls_discovered": 5274,
       "urls_attempted": 15711,
       "urls_archived": 15688,
       "non_content_captures": 0,
