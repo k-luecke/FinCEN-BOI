@@ -6975,6 +6975,7 @@ https://home.treasury.gov/news/press-releases/sb0699|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0700|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0701|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0702|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0703|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -15194,9 +15195,11 @@ https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrat
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-abbigail-iglesias|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-ahmed-hamada|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-alan-kaufman|GOV-PUBLIC|ncua.gov
+https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-allison-doman|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-aneicia-ford|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-ashley-viken|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-billy-ray-thomas|GOV-PUBLIC|ncua.gov
+https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-brenda-jensen|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-christopher-chelette|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-daniel-johnson|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/enforcement-actions/administrative-orders/2026/administrative-order-matter-haley-m-snodgrass|GOV-PUBLIC|ncua.gov
@@ -17307,6 +17310,7 @@ https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-five-individuals-par
 https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-one-individual-participating-affairs-any-federally-insured-depository-institution|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-three-individuals-participating-affairs-any-federally-insured-depository-institution|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-two-individuals-participating-affairs-any-federally-insured-depository-institution|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-two-individuals-participating-affairs-any-federally-insured-depository-institution-nov2026|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-prohibits-two-individuals-participating-affairs-any-federally-insured-depository-institution-october-2026|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-proposes-rule-permitted-payment-stablecoin-issuer-applications|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-raises-america-250-flag-commemorate-nations-250th-anniversary|GOV-PUBLIC|ncua.gov
@@ -17322,6 +17326,7 @@ https://ncua.gov/newsroom/press-release/2026/ncua-releases-second-quarter-2026-c
 https://ncua.gov/newsroom/press-release/2026/ncua-remain-open-credit-union-members-shares-insured-during-partial-federal-government-shutdown|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-seeks-comment-enhancing-and-streamlining-data-collection|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncuas-funds-receive-clean-audit-opinions|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/press-release/2026/new-simplified-share-insurance-coverage-trust-accounts-effective-december-1st|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/people-trust-community-federal-credit-union-closes|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/people-trust-community-federal-credit-union-closes/liquidation-notice|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/people-trust-community-federal-credit-union-conserved|GOV-PUBLIC|ncua.gov
@@ -24539,6 +24544,9 @@ https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-31/view|GOV-PUBLIC|vault.
 https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-32/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-33/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-34/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-35/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-36/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/100-hq-442529/100-hq-442529-part-37/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/16th%20Street%20Church%20Bombing%20/16th%20Street%20Church%20Bombing%20Part%2051%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/1962-arrest-of-cuban-saboteurs-in-new-york/1962%20Arrest%20of%20Cuban%20Saboteurs%20in%20New%20York%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/1993-crash-of-united-airlines-trip-23-boeing-247-nc13304/1933%20Crash%20of%20United%20Airlines%20Trip%2023%20Boeing%20247%20NC13304%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
@@ -35421,6 +35429,7 @@ https://www.federalregister.gov/documents/2026/10/06/2026-20430/requirements-for
 https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-the-requirement-to-collect-retain-and-transmit-information-on-funds-transfers-and|GOV-PUBLIC|Federal Register
 https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global|GOV-PUBLIC|Federal Register
 https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions|GOV-PUBLIC|Federal Register
+https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating|GOV-PUBLIC|Federal Register
 https://www.fincen.gov/1st-review-suspicious-activity-reporting-system-sars|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/1st-review-suspicious-activity-reporting-system-sars/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/2006-revisions-bank-secrecy-actanti-money-laundering-examination-manual-july-28-2006|GOV-PUBLIC|www.fincen.gov
@@ -42029,6 +42038,7 @@ https://www.govinfo.gov/content/pkg/FR-2026-10-06/pdf/2026-20430.pdf|GOV-PUBLIC|
 https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22809.pdf|GOV-PUBLIC|Federal Register
 https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22962.pdf|GOV-PUBLIC|Federal Register
 https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23614.pdf|GOV-PUBLIC|Federal Register
+https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24633.pdf|GOV-PUBLIC|Federal Register
 https://www.govinfo.gov/developers|GOV-PUBLIC|www.govinfo.gov
 https://www.govinfo.gov/developers/system-design|GOV-PUBLIC|www.govinfo.gov
 https://www.govinfo.gov/digital-preservation|GOV-PUBLIC|www.govinfo.gov
