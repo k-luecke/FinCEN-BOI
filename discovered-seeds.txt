@@ -6976,6 +6976,7 @@ https://home.treasury.gov/news/press-releases/sb0700|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0701|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0702|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0703|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0704|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -17253,6 +17254,7 @@ https://ncua.gov/newsroom/press-release/2026/comment-period-open-2027-q1-call-re
 https://ncua.gov/newsroom/press-release/2026/copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares/liquidation-notice|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/federal-prudential-regulators-ask-financial-institutions-detect-report-illicit-activity-related-illegal-aliens|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/press-release/2026/ffiec-finalizes-changes-financial-institutions-rating-system|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/fincen-issues-exceptive-relief-bank-secrecy-act-requirement-credit-unions|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/fincen-proposes-rulemaking-strengthen-customer-due-diligence-requirements|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/grant-funds-available-low-income-credit-unions-affected-hurricanes|GOV-PUBLIC|ncua.gov
@@ -27778,6 +27780,8 @@ https://vault.fbi.gov/paul-reubens/paul-reubens-final/view|GOV-PUBLIC|vault.fbi.
 https://vault.fbi.gov/paul-sarbanes/paul-sarbanes-part-01/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/paul-sarbanes/paul-sarbanes-part-02/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/paul-sarbanes/paul-sarbanes-part-03-final/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/paul-vario/paul-vario-part-01/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/paul-vario/paul-vario-part-02/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/paul-vario/paul-vario/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/paul-volcker/paul-volcker-part-01-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/paul-warnke/paul-warnke-final/view|GOV-PUBLIC|vault.fbi.gov
@@ -34114,6 +34118,8 @@ https://www.fdic.gov/node/133181|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133216|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133226|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133246|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/node/133271|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/node/133311|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26481|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26486|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26491|GOV-PUBLIC|www.fdic.gov
@@ -37033,6 +37039,7 @@ https://www.fincen.gov/news/news-releases/fincen-extends-comment-period-rule-aim
 https://www.fincen.gov/news/news-releases/fincen-extends-comment-period-rule-aimed-closing-anti-money-laundering/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-extends-deadline-companies-created-or-registered-2024-file-beneficial|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-extends-deadline-companies-created-or-registered-2024-file-beneficial/|GOV-PUBLIC|www.fincen.gov
+https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-extends-reopened-comment-period-proposed-rulemaking-certain-convertible|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-extends-reopened-comment-period-proposed-rulemaking-certain-convertible/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-extends-reopened-comment-period-proposed-rulemaking-certain-cvc-and|GOV-PUBLIC|www.fincen.gov
@@ -40670,6 +40677,7 @@ https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/i
 https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-prohibiting-4/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-prohibiting-Amendment|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-prohibiting-Amendment/|GOV-PUBLIC|www.fincen.gov
+https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-prohibiting-certain-transmittal-funds-involving-mexc-global-extension-effective-date/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-prohibiting/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-regarding-al|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/federal-register-notices/imposition-special-measure-regarding-al/|GOV-PUBLIC|www.fincen.gov
