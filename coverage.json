@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:20:09.921347+00:00",
+  "generated_at": "2026-12-05T18:23:44.179910+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,15 +73,15 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9848,
-      "urls_attempted": 12390,
-      "urls_archived": 12332,
+      "urls_discovered": 9849,
+      "urls_attempted": 12391,
+      "urls_archived": 12333,
       "non_content_captures": 0,
-      "urls_with_content": 12332,
+      "urls_with_content": 12333,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3159063868,
-      "median_object_bytes": 108778,
-      "p95_object_bytes": 392299,
+      "bytes": 3159127364,
+      "median_object_bytes": 108777,
+      "p95_object_bytes": 392296,
       "known_bulk_gaps": []
     },
     {
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526131,
+      "bytes": 632526577,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -112,15 +112,15 @@
     },
     {
       "host": "ncua.gov",
-      "urls_discovered": 9519,
-      "urls_attempted": 9831,
-      "urls_archived": 9828,
+      "urls_discovered": 9520,
+      "urls_attempted": 9835,
+      "urls_archived": 9832,
       "non_content_captures": 0,
-      "urls_with_content": 9828,
+      "urls_with_content": 9832,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3014374852,
+      "bytes": 3014612534,
       "median_object_bytes": 61391,
-      "p95_object_bytes": 1090627,
+      "p95_object_bytes": 1089939,
       "known_bulk_gaps": []
     },
     {
@@ -177,13 +177,13 @@
     },
     {
       "host": "vault.fbi.gov",
-      "urls_discovered": 5509,
-      "urls_attempted": 10067,
-      "urls_archived": 10065,
+      "urls_discovered": 5511,
+      "urls_attempted": 10070,
+      "urls_archived": 10068,
       "non_content_captures": 0,
-      "urls_with_content": 10065,
+      "urls_with_content": 10068,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 335894406,
+      "bytes": 335960336,
       "median_object_bytes": 21929,
       "p95_object_bytes": 22450,
       "known_bulk_gaps": []
@@ -218,7 +218,7 @@
     },
     {
       "host": "www.fdic.gov",
-      "urls_discovered": 5085,
+      "urls_discovered": 5087,
       "urls_attempted": 17161,
       "urls_archived": 17157,
       "non_content_captures": 0,
@@ -232,14 +232,14 @@
     {
       "host": "www.federalregister.gov",
       "urls_discovered": 326,
-      "urls_attempted": 785,
-      "urls_archived": 325,
+      "urls_attempted": 787,
+      "urls_archived": 326,
       "non_content_captures": 0,
-      "urls_with_content": 325,
+      "urls_with_content": 326,
       "ceiling_hit": "no",
-      "bytes": 1701751,
-      "median_object_bytes": 4341,
-      "p95_object_bytes": 8282,
+      "bytes": 1707003,
+      "median_object_bytes": 4343,
+      "p95_object_bytes": 8271,
       "known_bulk_gaps": [
         "Full FR document XML via API (only FinCEN-agency docs enumerated)"
       ]
@@ -272,7 +272,7 @@
     },
     {
       "host": "www.fincen.gov",
-      "urls_discovered": 6280,
+      "urls_discovered": 6282,
       "urls_attempted": 8264,
       "urls_archived": 7576,
       "non_content_captures": 0,
@@ -301,14 +301,14 @@
     {
       "host": "www.govinfo.gov",
       "urls_discovered": 508,
-      "urls_attempted": 18335,
-      "urls_archived": 18316,
+      "urls_attempted": 18336,
+      "urls_archived": 18317,
       "non_content_captures": 0,
-      "urls_with_content": 18316,
+      "urls_with_content": 18317,
       "ceiling_hit": "no",
-      "bytes": 16423861542,
+      "bytes": 16424199433,
       "median_object_bytes": 45656,
-      "p95_object_bytes": 1023136,
+      "p95_object_bytes": 1022975,
       "known_bulk_gaps": [
         "GovInfo bulk data collections (FR XML, CFR, court opinions)"
       ]
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136660,
+      "bytes": 193136955,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
