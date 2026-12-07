@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:13:10.215244+00:00",
+  "generated_at": "2026-12-07T23:15:23.268375+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,7 +73,7 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9849,
+      "urls_discovered": 9850,
       "urls_attempted": 12392,
       "urls_archived": 12334,
       "non_content_captures": 0,
@@ -138,7 +138,7 @@
     },
     {
       "host": "oig.treasury.gov",
-      "urls_discovered": 142,
+      "urls_discovered": 143,
       "urls_attempted": 296,
       "urls_archived": 296,
       "non_content_captures": 0,
@@ -177,7 +177,7 @@
     },
     {
       "host": "vault.fbi.gov",
-      "urls_discovered": 5511,
+      "urls_discovered": 5512,
       "urls_attempted": 10072,
       "urls_archived": 10070,
       "non_content_captures": 0,
@@ -218,7 +218,7 @@
     },
     {
       "host": "www.fdic.gov",
-      "urls_discovered": 5087,
+      "urls_discovered": 5088,
       "urls_attempted": 17163,
       "urls_archived": 17159,
       "non_content_captures": 0,
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136944,
+      "bytes": 193137024,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
@@ -341,7 +341,7 @@
     },
     {
       "host": "www.occ.gov",
-      "urls_discovered": 5274,
+      "urls_discovered": 5297,
       "urls_attempted": 15721,
       "urls_archived": 15698,
       "non_content_captures": 0,
