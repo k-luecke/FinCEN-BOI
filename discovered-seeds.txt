@@ -6977,6 +6977,7 @@ https://home.treasury.gov/news/press-releases/sb0701|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0702|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0703|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0704|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0705|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -19482,6 +19483,7 @@ https://oig.treasury.gov/office-management|GOV-PUBLIC|oig.treasury.gov
 https://oig.treasury.gov/office-management/|GOV-PUBLIC|oig.treasury.gov
 https://oig.treasury.gov/office-of-investigations|GOV-PUBLIC|oig.treasury.gov
 https://oig.treasury.gov/office-of-investigations/|GOV-PUBLIC|oig.treasury.gov
+https://oig.treasury.gov/omb-m-12-12/|GOV-PUBLIC|oig.treasury.gov
 https://oig.treasury.gov/other-reports|GOV-PUBLIC|oig.treasury.gov
 https://oig.treasury.gov/other-reports-testimonies|GOV-PUBLIC|oig.treasury.gov
 https://oig.treasury.gov/other-reports-testimonies/|GOV-PUBLIC|oig.treasury.gov
@@ -29677,6 +29679,7 @@ https://vault.fbi.gov/thomas-crooks/thomas-crooks-part-07/view|GOV-PUBLIC|vault.
 https://vault.fbi.gov/thomas-crooks/thomas-crooks-part-08/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/thomas-crooks/thomas-crooks-part-09/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/thomas-crooks/thomas-crooks-part-10/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/thomas-crooks/thomas-crooks-part-11/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/thomas-dalesandro-jr/Thomas%20D%20Alesandro%20Jr.%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/thomas-desimone-two-guns/Thomas%20DeSimone%20%28Two%20Guns%29%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/thomas-dillon/thomas-dillon/view|GOV-PUBLIC|vault.fbi.gov
@@ -34120,6 +34123,7 @@ https://www.fdic.gov/node/133226|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133246|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133271|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/133311|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/node/133331|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26481|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26486|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/node/26491|GOV-PUBLIC|www.fdic.gov
@@ -47922,6 +47926,9 @@ https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-58a.pdf|GOV-PUBL
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-6.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-60.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-61.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-62.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-7.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-8.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-9.html|GOV-PUBLIC|www.occ.gov
@@ -47978,6 +47985,7 @@ https://www.occ.gov/news-issuances/congressional-testimony/2024/ct-occ-2024-62-o
 https://www.occ.gov/news-issuances/congressional-testimony/2024/ct-occ-2024-62-written.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/congressional-testimony/2025/ct-occ-2025-117-written.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/congressional-testimony/2026/ct-occ-2026-10-written.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/congressional-testimony/2026/ct-occ-2026-107-written.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/congressional-testimony/2026/ct-occ-2026-46-written.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2004/69fr62748.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2005/70fr45323.pdf|GOV-PUBLIC|www.occ.gov
@@ -48385,6 +48393,8 @@ https://www.occ.gov/news-issuances/federal-register/2026/91fr58536.pdf|GOV-PUBLI
 https://www.occ.gov/news-issuances/federal-register/2026/91fr67000.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2026/91fr7163.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2026/91fr74279.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/federal-register/2026/91fr75747.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/federal-register/2026/91fr76955.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2026/91fr9977.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2026/96fr29340.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/federal-register/2026/96fr29350.pdf|GOV-PUBLIC|www.occ.gov
@@ -49683,7 +49693,12 @@ https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-102a.pdf|GOV-P
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-103.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-107.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-108.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-11.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-12.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-13.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-13a.pdf|GOV-PUBLIC|www.occ.gov
@@ -50085,6 +50100,8 @@ https://www.occ.gov/publications-and-resources/publications/comptrollers-handboo
 https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/allowances-for-credit-losses/pub-ch-allowances-credit-losses.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/asset-management/index-asset-management.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/asset-management/pub-ch-asset-management-previous.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/consumer-leasing-act/index-consumer-leasing-act.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/consumer-leasing-act/pub-ch-consumer-leasing-act.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/corporate-risk-governance/index-corporate-and-risk-governance.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/earnings/index-earnings.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/earnings/pub-ch-earnings.pdf|GOV-PUBLIC|www.occ.gov
@@ -50565,6 +50582,7 @@ https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-appli
 https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/moonpay-national-trust-bank-combined-cv-pa.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/morgan-stanley-digital-trust-na.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/nubank-national-association.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/okx-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/openreserve-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/payo-digital-bank-na.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/payward-national-trust-company.pdf|GOV-PUBLIC|www.occ.gov
@@ -51045,6 +51063,9 @@ https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1194.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1195.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1196.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1197.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1198.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/int1199.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/scl2026-01.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/scl2026-02.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/index-interpretations-and-decisions.html|GOV-PUBLIC|www.occ.gov
@@ -51058,15 +51079,18 @@ https://www.occ.gov/topics/charters-and-licensing/public-comment/catena-trust-ba
 https://www.occ.gov/topics/charters-and-licensing/public-comment/dakota-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/edx-markets-holding-company.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/enova-inter-inc-south-jordan-ut.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/public-comment/galaxy-national-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/gurufin-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/lorum-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/merger-app-columbia-bnk-and-atlantic-stewardship-bnk.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/merger-united-bank-into-peoples-united-bank-na.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/modern-treasury-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/public-comment/moonpay-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/oppfi-interim-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/payo-digital-bank-na.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/payward-national-trust-company.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/rain-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/charters-and-licensing/public-comment/ramp-national-trust-bank.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/revolut-bank-us-na-stamford-ct.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/sezzle-bank-national-association.pdf|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/charters-and-licensing/public-comment/submitting-public-comment-on-licensing-applications.pdf|GOV-PUBLIC|www.occ.gov
@@ -52358,12 +52382,15 @@ https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-a
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-component-ratings-q1-2025.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-component-ratings-q4-2024.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-component-ratings-ras1-q1-2024.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-ratings-mra-q1-2025.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-ratings-mra-q2-2026.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-ratings-q3-2022.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-ratings-q4-2024.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-composite-ratings-ras-and-vol-q4-2025.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-consumer-compliance-q2-2023.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-cra-rating-q1-2024.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-cra-rating-q4-2024.html|GOV-PUBLIC|www.occ.gov
+https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-cra-rating-q4-2025.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-fair-lending-referral-1q-2019.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-fair-lending-referral-flr2-q1-2024.html|GOV-PUBLIC|www.occ.gov
 https://www.occ.gov/topics/supervision-and-examination/dispute-resolution/bank-appeals/summaries/files/appeal-fair-lending-referral-flr2-q3-2023.html|GOV-PUBLIC|www.occ.gov
