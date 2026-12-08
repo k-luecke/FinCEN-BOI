@@ -1,11 +1,11 @@
 # Recovery report — challenge-aware lawful recovery
 
-Generated 2026-12-07T23:15:20.176670+00:00 from committed recovery state. No CAPTCHA solving, proxy/identity rotation, fingerprint spoofing, or rate-limit circumvention is used anywhere in this pipeline: challenged endpoints are routed around through lawful public representations, or recorded as unresolved.
+Generated 2026-12-08T21:33:37.781711+00:00 from committed recovery state. No CAPTCHA solving, proxy/identity rotation, fingerprint spoofing, or rate-limit circumvention is used anywhere in this pipeline: challenged endpoints are routed around through lawful public representations, or recorded as unresolved.
 
 ## 1. Challenge / non-content responses
 
-- **6298** challenge/non-content observations across the corpus (latest observation per URL).
-- Requested-URL coverage states: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 326, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
+- **6299** challenge/non-content observations across the corpus (latest observation per URL).
+- Requested-URL coverage states: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1128, RECOVERED_OFFICIAL_MIRROR: 326, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
 
 ## 2. Hosts generating them
 
@@ -29,14 +29,14 @@ Generated 2026-12-07T23:15:20.176670+00:00 from committed recovery state. No CAP
 | www.govinfo.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1054 |
 | www.justice.gov | RECOVERED_WEB_ARCHIVE: 3267, UNRESOLVED_CHALLENGE: 1105, NON_CONTENT_TECHNICAL_RESPONSE: 1 |
 | www.ncua.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
-| www.occ.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
+| www.occ.gov | NON_CONTENT_TECHNICAL_RESPONSE: 2 |
 | www.sec.gov | UNRESOLVED_CHALLENGE: 166, NON_CONTENT_TECHNICAL_RESPONSE: 2, ACCESS_RESTRICTED: 1 |
 | www.treasury.gov | NON_CONTENT_TECHNICAL_RESPONSE: 25 |
 
 ## 3. Document identities
 
-- 6298 identities built; 5949 resolved via API metadata or URL-slug derivation.
-- Document-identity coverage: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 326, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
+- 6299 identities built; 5950 resolved via API metadata or URL-slug derivation.
+- Document-identity coverage: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1128, RECOVERED_OFFICIAL_MIRROR: 326, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
 
 ## 4–7. Recovery outcomes
 
@@ -44,7 +44,7 @@ Generated 2026-12-07T23:15:20.176670+00:00 from committed recovery state. No CAP
 - Official government mirrors (`OFFICIAL_MIRROR`): 326
 - Public web archive (`ARCHIVED_VERSION`): 3337
 - Derived representations (API metadata records): 326
-- Still unresolved: **2635** (by tier: {0: 159, 1: 732, 2: 1744})
+- Still unresolved: **2636** (by tier: {0: 159, 1: 732, 2: 1745})
 
 ## 8. Highest-value challenged collections
 
