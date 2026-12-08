@@ -6978,6 +6978,8 @@ https://home.treasury.gov/news/press-releases/sb0702|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0703|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0704|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0705|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0706|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0707|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -14152,6 +14154,7 @@ https://ncua.gov/files/publications/no-fear-act/no-fear-statistics-fy-2025-4q.pd
 https://ncua.gov/files/publications/no-fear-act/no-fear-statistics-fy-2026-1q.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/publications/no-fear-act/no-fear-statistics-fy-2026-2q.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/publications/no-fear-act/no-fear-statistics-fy-2026-3q.pdf|GOV-PUBLIC|ncua.gov
+https://ncua.gov/files/publications/no-fear-act/no-fear-statistics-fy-2026-4q.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/publications/nol-economic-scenario-background.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/publications/oig-audit-ncua-closing-package-schedule.pdf|GOV-PUBLIC|ncua.gov
 https://ncua.gov/files/publications/oig-evaluation-stabilization-fund-closure-setting-normal-operating-level.pdf|GOV-PUBLIC|ncua.gov
@@ -35440,6 +35443,7 @@ https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-th
 https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global|GOV-PUBLIC|Federal Register
 https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions|GOV-PUBLIC|Federal Register
 https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating|GOV-PUBLIC|Federal Register
+https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global|GOV-PUBLIC|Federal Register
 https://www.fincen.gov/1st-review-suspicious-activity-reporting-system-sars|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/1st-review-suspicious-activity-reporting-system-sars/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/2006-revisions-bank-secrecy-actanti-money-laundering-examination-manual-july-28-2006|GOV-PUBLIC|www.fincen.gov
@@ -42051,6 +42055,7 @@ https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22809.pdf|GOV-PUBLIC|
 https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22962.pdf|GOV-PUBLIC|Federal Register
 https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23614.pdf|GOV-PUBLIC|Federal Register
 https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24633.pdf|GOV-PUBLIC|Federal Register
+https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24887.pdf|GOV-PUBLIC|Federal Register
 https://www.govinfo.gov/developers|GOV-PUBLIC|www.govinfo.gov
 https://www.govinfo.gov/developers/system-design|GOV-PUBLIC|www.govinfo.gov
 https://www.govinfo.gov/digital-preservation|GOV-PUBLIC|www.govinfo.gov
