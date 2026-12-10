@@ -1,11 +1,11 @@
 # Recovery report — challenge-aware lawful recovery
 
-Generated 2026-12-08T21:33:37.781711+00:00 from committed recovery state. No CAPTCHA solving, proxy/identity rotation, fingerprint spoofing, or rate-limit circumvention is used anywhere in this pipeline: challenged endpoints are routed around through lawful public representations, or recorded as unresolved.
+Generated 2026-12-10T00:21:11.239655+00:00 from committed recovery state. No CAPTCHA solving, proxy/identity rotation, fingerprint spoofing, or rate-limit circumvention is used anywhere in this pipeline: challenged endpoints are routed around through lawful public representations, or recorded as unresolved.
 
 ## 1. Challenge / non-content responses
 
 - **6299** challenge/non-content observations across the corpus (latest observation per URL).
-- Requested-URL coverage states: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1128, RECOVERED_OFFICIAL_MIRROR: 326, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
+- Requested-URL coverage states: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 327, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
 
 ## 2. Hosts generating them
 
@@ -22,29 +22,29 @@ Generated 2026-12-08T21:33:37.781711+00:00 from committed recovery state. No CAP
 | vault.fbi.gov | NON_CONTENT_TECHNICAL_RESPONSE: 2 |
 | www.congress.gov | ACCESS_RESTRICTED: 31, RECOVERED_WEB_ARCHIVE: 28 |
 | www.fdic.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
-| www.federalregister.gov | RECOVERED_OFFICIAL_MIRROR: 326, UNRESOLVED_CHALLENGE: 135 |
+| www.federalregister.gov | RECOVERED_OFFICIAL_MIRROR: 327, UNRESOLVED_CHALLENGE: 135 |
 | www.ffiec.gov | ACCESS_RESTRICTED: 14 |
 | www.fincen.gov | NON_CONTENT_TECHNICAL_RESPONSE: 8, ACCESS_RESTRICTED: 5 |
 | www.gao.gov | RECOVERED_WEB_ARCHIVE: 41, UNRESOLVED_CHALLENGE: 13, ACCESS_RESTRICTED: 3, ARCHIVED_CONTENT: 1 |
 | www.govinfo.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1054 |
 | www.justice.gov | RECOVERED_WEB_ARCHIVE: 3267, UNRESOLVED_CHALLENGE: 1105, NON_CONTENT_TECHNICAL_RESPONSE: 1 |
 | www.ncua.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
-| www.occ.gov | NON_CONTENT_TECHNICAL_RESPONSE: 2 |
+| www.occ.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
 | www.sec.gov | UNRESOLVED_CHALLENGE: 166, NON_CONTENT_TECHNICAL_RESPONSE: 2, ACCESS_RESTRICTED: 1 |
 | www.treasury.gov | NON_CONTENT_TECHNICAL_RESPONSE: 25 |
 
 ## 3. Document identities
 
 - 6299 identities built; 5950 resolved via API metadata or URL-slug derivation.
-- Document-identity coverage: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1128, RECOVERED_OFFICIAL_MIRROR: 326, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
+- Document-identity coverage: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 327, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
 
 ## 4–7. Recovery outcomes
 
 - Same-agency recoveries (`SAME_DOCUMENT`): 1
-- Official government mirrors (`OFFICIAL_MIRROR`): 326
+- Official government mirrors (`OFFICIAL_MIRROR`): 327
 - Public web archive (`ARCHIVED_VERSION`): 3337
-- Derived representations (API metadata records): 326
-- Still unresolved: **2636** (by tier: {0: 159, 1: 732, 2: 1745})
+- Derived representations (API metadata records): 327
+- Still unresolved: **2635** (by tier: {0: 159, 1: 732, 2: 1744})
 
 ## 8. Highest-value challenged collections
 
@@ -56,7 +56,7 @@ Ranked by preservation tier of pending items — Tier 0 (FinCEN/BOI/CTA core) fi
 
 ## 10. Federal Register
 
-- FR URL states: RECOVERED_OFFICIAL_MIRROR: 326, UNRESOLVED_CHALLENGE: 135
+- FR URL states: RECOVERED_OFFICIAL_MIRROR: 327, UNRESOLVED_CHALLENGE: 135
 - Each recovered FR document links its page identity to the official GovInfo bytes (`FR_API_RECORD --REPRESENTS--> GOVINFO_DOCUMENT`); both identities preserved.
 
 ## 11. Congress / GAO
@@ -67,7 +67,7 @@ Ranked by preservation tier of pending items — Tier 0 (FinCEN/BOI/CTA core) fi
 ## 12. Challenge fingerprints observed
 
 - `UNKNOWN_RESPONSE|detection_mode:metadata_only|expected_document_got_html` × 1048
-- `ACCESS_INTERSTITIAL|redirect_to_interstitial_endpoint` × 461
+- `ACCESS_INTERSTITIAL|redirect_to_interstitial_endpoint` × 462
 - `ERROR_RESPONSE|http_status:403` × 113
 - `BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2410` × 90
 - `BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2419` × 76
@@ -85,8 +85,8 @@ Ranked by preservation tier of pending items — Tier 0 (FinCEN/BOI/CTA core) fi
 ## 13. Most effective alternate routes
 
 - `wayback_cdx`: 3337 links
-- `federal_register_api_inventory_crossref`: 326 links
-- `federal_register_api`: 326 links
+- `federal_register_api_inventory_crossref`: 327 links
+- `federal_register_api`: 327 links
 - `ordinary_retry_probe`: 1 links
 
 ## 14. Access-limited gaps
