@@ -6983,6 +6983,7 @@ https://home.treasury.gov/news/press-releases/sb0706|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0707|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0708|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0709|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0710|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -9621,6 +9622,7 @@ https://home.treasury.gov/policy-issues/financial-markets-financial-institutions
 https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/financial-stability-oversight-council/studies-and-reports/annual-reports/fsoc-2022-annual-report|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/financial-stability-oversight-council/studies-and-reports/annual-reports/fsoc-2023-annual-report|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/financial-stability-oversight-council/studies-and-reports/annual-reports/fsoc-2024-annual-report|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/financial-stability-oversight-council/studies-and-reports/annual-reports/fsoc-2025-annual-report|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc/about-fsoc|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc/about-fsoc/thomas-e-workman|GOV-PUBLIC|home.treasury.gov
@@ -14798,6 +14800,7 @@ https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-17-20
 https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-17-2020-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-17-2024-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-17-2024-meeting/final-rule-succession-planning|GOV-PUBLIC|ncua.gov
+https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-17-2026-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-18-2020-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-18-2025-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/board-meetings-agendas-results/board-agenda-december-2-2020-meeting|GOV-PUBLIC|ncua.gov
@@ -15601,6 +15604,7 @@ https://ncua.gov/news/events/2026/comments-proposed-third-party-risk-management-
 https://ncua.gov/news/events/2026/ncua-board-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/events/2026/ncua-board-meeting-1|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/events/2026/ncua-board-meeting-2|GOV-PUBLIC|ncua.gov
+https://ncua.gov/news/events/2026/ncua-board-meeting-3|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/events/2026/ncua-host-webinar-2026-supervisory-priorities|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/events/2026/public-budget-hearing-set-november-17|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/events/2027/comments-mbl-interim-final-rule-due-january-4|GOV-PUBLIC|ncua.gov
@@ -17302,6 +17306,7 @@ https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-proposed-depende
 https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-regulatory-updates-share-insurance-fund-and-mid-year-budget|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-extends-loan-interest-rate-ceiling|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-april-9|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-december-17|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-january-22|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-meeting-june-24|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-hold-public-hearing-2027-2028-staff-draft-budget|GOV-PUBLIC|ncua.gov
@@ -26345,6 +26350,8 @@ https://vault.fbi.gov/fort-hood-shooting-on-april-2-2014/fort-hood-shooting-on-a
 https://vault.fbi.gov/fort-hood-shooting-on-april-2-2014/fort-hood-shooting-on-april-2-2014/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/fort-hood-shooting-on-november-5-2009/fort-hood-shooting-on-november-5-2009-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/fortney-stark/fortney-stark-part-01%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/fortney-stark/fortney-stark-part-01/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/fortney-stark/fortney-stark-part-02-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/frances-welsing/frances-welsing-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/francesco-cali/Francesco%20Cali%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/francis-salemme/francis-salemme-part-01/view|GOV-PUBLIC|vault.fbi.gov
@@ -29537,6 +29544,7 @@ https://vault.fbi.gov/special-counsel-mueller-investigation-records/special-coun
 https://vault.fbi.gov/special-counsel-mueller-investigation-records/special-counsel-mueller-investigation-records-part-55/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/special-counsel-mueller-investigation-records/special-counsel-mueller-investigation-records-part-56/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/special-counsel-mueller-investigation-records/special-counsel-mueller-investigation-records-part-57/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/special-counsel-mueller-investigation-records/special-counsel-mueller-investigation-records-part-58/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/special-intelligence-service/SIS%20History%20Part%2001/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/special-intelligence-service/SIS%20History%20Part%2002/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/special-intelligence-service/SIS%20History%20Part%2003/view|GOV-PUBLIC|vault.fbi.gov
@@ -37270,6 +37278,7 @@ https://www.fincen.gov/news/news-releases/fincen-issues-guidance-msbs-anti-money
 https://www.fincen.gov/news/news-releases/fincen-issues-guidance-msbs-anti-money-laundering-program-requirements-dealing/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-issues-guidance-regarding-due-diligence-requirements-under-bank-secrecy|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-issues-guidance-regarding-due-diligence-requirements-under-bank-secrecy/|GOV-PUBLIC|www.fincen.gov
+https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-issues-guidance-suspicious-activity-reporting-requirements-mutual-funds|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-issues-guidance-suspicious-activity-reporting-requirements-mutual-funds/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/fincen-issues-guidance-virtual-currencies-and-regulatory-responsibilities|GOV-PUBLIC|www.fincen.gov
@@ -41256,6 +41265,7 @@ https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-acceptin
 https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-accepting-accounts-foreign-governments-foreign/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-application-customer-identification-program-rule|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-application-customer-identification-program-rule/|GOV-PUBLIC|www.fincen.gov
+https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-clarifying-bsa-obligations-respect-businesses-associated-marijuana-related-activities/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-customer-identification-regulations-financial|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-customer-identification-regulations-financial/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/resources/statutes-regulations/guidance/guidance-dealers-including-certain-retailers-precious|GOV-PUBLIC|www.fincen.gov
