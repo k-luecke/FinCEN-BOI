@@ -1,11 +1,11 @@
 # Recovery report — challenge-aware lawful recovery
 
-Generated 2026-12-11T02:52:38.890367+00:00 from committed recovery state. No CAPTCHA solving, proxy/identity rotation, fingerprint spoofing, or rate-limit circumvention is used anywhere in this pipeline: challenged endpoints are routed around through lawful public representations, or recorded as unresolved.
+Generated 2026-12-12T02:49:16.321750+00:00 from committed recovery state. No CAPTCHA solving, proxy/identity rotation, fingerprint spoofing, or rate-limit circumvention is used anywhere in this pipeline: challenged endpoints are routed around through lawful public representations, or recorded as unresolved.
 
 ## 1. Challenge / non-content responses
 
-- **6300** challenge/non-content observations across the corpus (latest observation per URL).
-- Requested-URL coverage states: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 327, ACCESS_RESTRICTED: 90, ARCHIVED_CONTENT: 1
+- **6297** challenge/non-content observations across the corpus (latest observation per URL).
+- Requested-URL coverage states: RECOVERED_WEB_ARCHIVE: 3334, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 327, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
 
 ## 2. Hosts generating them
 
@@ -21,11 +21,11 @@ Generated 2026-12-11T02:52:38.890367+00:00 from committed recovery state. No CAP
 | treasury.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
 | vault.fbi.gov | NON_CONTENT_TECHNICAL_RESPONSE: 2 |
 | www.congress.gov | ACCESS_RESTRICTED: 31, RECOVERED_WEB_ARCHIVE: 28 |
-| www.fdic.gov | ACCESS_RESTRICTED: 1, NON_CONTENT_TECHNICAL_RESPONSE: 1 |
+| www.fdic.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
 | www.federalregister.gov | RECOVERED_OFFICIAL_MIRROR: 327, UNRESOLVED_CHALLENGE: 135 |
 | www.ffiec.gov | ACCESS_RESTRICTED: 14 |
 | www.fincen.gov | NON_CONTENT_TECHNICAL_RESPONSE: 8, ACCESS_RESTRICTED: 5 |
-| www.gao.gov | RECOVERED_WEB_ARCHIVE: 41, UNRESOLVED_CHALLENGE: 13, ACCESS_RESTRICTED: 3, ARCHIVED_CONTENT: 1 |
+| www.gao.gov | RECOVERED_WEB_ARCHIVE: 39, UNRESOLVED_CHALLENGE: 13, ACCESS_RESTRICTED: 3, ARCHIVED_CONTENT: 1 |
 | www.govinfo.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1054 |
 | www.justice.gov | RECOVERED_WEB_ARCHIVE: 3267, UNRESOLVED_CHALLENGE: 1105, NON_CONTENT_TECHNICAL_RESPONSE: 1 |
 | www.ncua.gov | NON_CONTENT_TECHNICAL_RESPONSE: 1 |
@@ -35,8 +35,8 @@ Generated 2026-12-11T02:52:38.890367+00:00 from committed recovery state. No CAP
 
 ## 3. Document identities
 
-- 6300 identities built; 5951 resolved via API metadata or URL-slug derivation.
-- Document-identity coverage: RECOVERED_WEB_ARCHIVE: 3336, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 327, ACCESS_RESTRICTED: 90, ARCHIVED_CONTENT: 1
+- 6297 identities built; 5950 resolved via API metadata or URL-slug derivation.
+- Document-identity coverage: RECOVERED_WEB_ARCHIVE: 3334, UNRESOLVED_CHALLENGE: 1419, NON_CONTENT_TECHNICAL_RESPONSE: 1127, RECOVERED_OFFICIAL_MIRROR: 327, ACCESS_RESTRICTED: 89, ARCHIVED_CONTENT: 1
 
 ## 4–7. Recovery outcomes
 
@@ -44,7 +44,7 @@ Generated 2026-12-11T02:52:38.890367+00:00 from committed recovery state. No CAP
 - Official government mirrors (`OFFICIAL_MIRROR`): 327
 - Public web archive (`ARCHIVED_VERSION`): 3337
 - Derived representations (API metadata records): 327
-- Still unresolved: **2636** (by tier: {0: 160, 1: 732, 2: 1744})
+- Still unresolved: **2635** (by tier: {0: 159, 1: 732, 2: 1744})
 
 ## 8. Highest-value challenged collections
 
@@ -62,13 +62,13 @@ Ranked by preservation tier of pending items — Tier 0 (FinCEN/BOI/CTA core) fi
 ## 11. Congress / GAO
 
 - Congress: ACCESS_RESTRICTED: 34, RECOVERED_WEB_ARCHIVE: 28
-- GAO: RECOVERED_WEB_ARCHIVE: 41, UNRESOLVED_CHALLENGE: 13, ACCESS_RESTRICTED: 3, ARCHIVED_CONTENT: 1
+- GAO: RECOVERED_WEB_ARCHIVE: 39, UNRESOLVED_CHALLENGE: 13, ACCESS_RESTRICTED: 3, ARCHIVED_CONTENT: 1
 
 ## 12. Challenge fingerprints observed
 
 - `UNKNOWN_RESPONSE|detection_mode:metadata_only|expected_document_got_html` × 1048
 - `ACCESS_INTERSTITIAL|redirect_to_interstitial_endpoint` × 462
-- `ERROR_RESPONSE|http_status:403` × 114
+- `ERROR_RESPONSE|http_status:403` × 113
 - `BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2410` × 90
 - `BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2419` × 76
 - `BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2443` × 67
@@ -91,7 +91,7 @@ Ranked by preservation tier of pending items — Tier 0 (FinCEN/BOI/CTA core) fi
 
 ## 14. Access-limited gaps
 
-- 90 URLs are access-restricted (401/403 without challenge markup). These are recorded as gaps and never evaded.
+- 89 URLs are access-restricted (401/403 without challenge markup). These are recorded as gaps and never evaded.
 
 ## 15. Retry posture
 

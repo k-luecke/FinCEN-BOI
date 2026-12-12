@@ -23,14 +23,14 @@
     "gao": {
       "ACCESS_RESTRICTED": 3,
       "ARCHIVED_CONTENT": 1,
-      "RECOVERED_WEB_ARCHIVE": 41,
+      "RECOVERED_WEB_ARCHIVE": 39,
       "UNRESOLVED_CHALLENGE": 13
     },
     "govinfo": {
       "NON_CONTENT_TECHNICAL_RESPONSE": 1054
     },
     "other": {
-      "ACCESS_RESTRICTED": 19,
+      "ACCESS_RESTRICTED": 18,
       "NON_CONTENT_TECHNICAL_RESPONSE": 11
     },
     "sec": {
@@ -78,7 +78,6 @@
       "RECOVERED_WEB_ARCHIVE": 28
     },
     "www.fdic.gov": {
-      "ACCESS_RESTRICTED": 1,
       "NON_CONTENT_TECHNICAL_RESPONSE": 1
     },
     "www.federalregister.gov": {
@@ -95,7 +94,7 @@
     "www.gao.gov": {
       "ACCESS_RESTRICTED": 3,
       "ARCHIVED_CONTENT": 1,
-      "RECOVERED_WEB_ARCHIVE": 41,
+      "RECOVERED_WEB_ARCHIVE": 39,
       "UNRESOLVED_CHALLENGE": 13
     },
     "www.govinfo.gov": {
@@ -121,18 +120,18 @@
       "NON_CONTENT_TECHNICAL_RESPONSE": 25
     }
   },
-  "challenge_observations": 6300,
-  "document_identities": 6300,
+  "challenge_observations": 6297,
+  "document_identities": 6297,
   "document_identity_coverage": {
-    "ACCESS_RESTRICTED": 90,
+    "ACCESS_RESTRICTED": 89,
     "ARCHIVED_CONTENT": 1,
     "NON_CONTENT_TECHNICAL_RESPONSE": 1127,
     "RECOVERED_OFFICIAL_MIRROR": 327,
-    "RECOVERED_WEB_ARCHIVE": 3336,
+    "RECOVERED_WEB_ARCHIVE": 3334,
     "UNRESOLVED_CHALLENGE": 1419
   },
-  "generated_at": "2026-12-11T02:52:38.890367+00:00",
-  "identities_resolved": 5951,
+  "generated_at": "2026-12-12T02:49:16.321750+00:00",
+  "identities_resolved": 5950,
   "recovery_links": 3992,
   "recovery_links_by_method": {
     "federal_register_api": 327,
@@ -147,11 +146,11 @@
     "SAME_DOCUMENT": 1
   },
   "requested_url_coverage": {
-    "ACCESS_RESTRICTED": 90,
+    "ACCESS_RESTRICTED": 89,
     "ARCHIVED_CONTENT": 1,
     "NON_CONTENT_TECHNICAL_RESPONSE": 1127,
     "RECOVERED_OFFICIAL_MIRROR": 327,
-    "RECOVERED_WEB_ARCHIVE": 3336,
+    "RECOVERED_WEB_ARCHIVE": 3334,
     "UNRESOLVED_CHALLENGE": 1419
   },
   "semantics_note": "BOT_CHALLENGE / non-content captures are never counted as ARCHIVED_CONTENT. RECOVERED_* states preserve the distinction between original publisher and retrieval host; original challenge observations are retained.",
@@ -169,12 +168,12 @@
     "BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2564": 57,
     "BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2575": 46,
     "BOT_CHALLENGE|detection_mode:metadata_only|expected_document_body_missing|host_challenge_pattern|small_html_success:2586": 61,
-    "ERROR_RESPONSE|http_status:403": 114,
+    "ERROR_RESPONSE|http_status:403": 113,
     "UNKNOWN_RESPONSE|detection_mode:metadata_only|expected_document_got_html": 1048
   },
-  "unresolved": 2636,
+  "unresolved": 2635,
   "unresolved_by_tier": {
-    "0": 160,
+    "0": 159,
     "1": 732,
     "2": 1744
   }
