@@ -40,9 +40,9 @@
     "WEB-ARCHIVE": 13373
   },
   "discovered_urls": 57563,
-  "durability_note": "release assets verified this run",
-  "durably_archived_urls": 156020,
-  "generated_at": "2026-12-12T22:32:22.578933+00:00",
+  "durability_note": "not verified this run \u2014 see releases for durable copies",
+  "durably_archived_urls": 0,
+  "generated_at": "2026-12-13T01:32:36.910801+00:00",
   "graph_entities": 1014,
   "graph_people": 345,
   "ledger_change_types": {

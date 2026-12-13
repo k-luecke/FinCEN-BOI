@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:49:19.469742+00:00",
+  "generated_at": "2026-12-13T01:32:40.207786+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526581,
+      "bytes": 632526580,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -113,14 +113,14 @@
     {
       "host": "ncua.gov",
       "urls_discovered": 9527,
-      "urls_attempted": 9842,
-      "urls_archived": 9839,
+      "urls_attempted": 9843,
+      "urls_archived": 9840,
       "non_content_captures": 0,
-      "urls_with_content": 9839,
+      "urls_with_content": 9840,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3015190856,
-      "median_object_bytes": 61390,
-      "p95_object_bytes": 1088735,
+      "bytes": 3015251694,
+      "median_object_bytes": 61389,
+      "p95_object_bytes": 1088563,
       "known_bulk_gaps": []
     },
     {
@@ -219,12 +219,12 @@
     {
       "host": "www.fdic.gov",
       "urls_discovered": 5089,
-      "urls_attempted": 17164,
-      "urls_archived": 17160,
+      "urls_attempted": 17165,
+      "urls_archived": 17161,
       "non_content_captures": 0,
-      "urls_with_content": 17160,
+      "urls_with_content": 17161,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 1268132736,
+      "bytes": 1268208895,
       "median_object_bytes": 68733,
       "p95_object_bytes": 92304,
       "known_bulk_gaps": []
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136905,
+      "bytes": 193136900,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
@@ -347,7 +347,7 @@
       "non_content_captures": 0,
       "urls_with_content": 15721,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3335567119,
+      "bytes": 3335566338,
       "median_object_bytes": 60519,
       "p95_object_bytes": 868712,
       "known_bulk_gaps": []
