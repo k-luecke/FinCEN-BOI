@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:32:40.207786+00:00",
+  "generated_at": "2026-12-14T01:19:37.263489+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -112,7 +112,7 @@
     },
     {
       "host": "ncua.gov",
-      "urls_discovered": 9527,
+      "urls_discovered": 9528,
       "urls_attempted": 9843,
       "urls_archived": 9840,
       "non_content_captures": 0,
@@ -218,7 +218,7 @@
     },
     {
       "host": "www.fdic.gov",
-      "urls_discovered": 5089,
+      "urls_discovered": 5095,
       "urls_attempted": 17165,
       "urls_archived": 17161,
       "non_content_captures": 0,
@@ -291,7 +291,7 @@
       "non_content_captures": 52,
       "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026484,
+      "bytes": 6715026490,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136900,
+      "bytes": 193136906,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
