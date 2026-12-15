@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:19:37.263489+00:00",
+  "generated_at": "2026-12-15T07:01:33.067669+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,7 +73,7 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9857,
+      "urls_discovered": 9858,
       "urls_attempted": 12400,
       "urls_archived": 12342,
       "non_content_captures": 0,
@@ -113,14 +113,14 @@
     {
       "host": "ncua.gov",
       "urls_discovered": 9528,
-      "urls_attempted": 9843,
-      "urls_archived": 9840,
+      "urls_attempted": 9844,
+      "urls_archived": 9841,
       "non_content_captures": 0,
-      "urls_with_content": 9840,
+      "urls_with_content": 9841,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3015251694,
-      "median_object_bytes": 61389,
-      "p95_object_bytes": 1088563,
+      "bytes": 3015701714,
+      "median_object_bytes": 61390,
+      "p95_object_bytes": 1088392,
       "known_bulk_gaps": []
     },
     {
@@ -177,13 +177,13 @@
     },
     {
       "host": "vault.fbi.gov",
-      "urls_discovered": 5516,
+      "urls_discovered": 5521,
       "urls_attempted": 10077,
       "urls_archived": 10075,
       "non_content_captures": 0,
       "urls_with_content": 10075,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 336114929,
+      "bytes": 336115000,
       "median_object_bytes": 21929,
       "p95_object_bytes": 22450,
       "known_bulk_gaps": []
@@ -219,14 +219,14 @@
     {
       "host": "www.fdic.gov",
       "urls_discovered": 5095,
-      "urls_attempted": 17165,
-      "urls_archived": 17161,
+      "urls_attempted": 17171,
+      "urls_archived": 17167,
       "non_content_captures": 0,
-      "urls_with_content": 17161,
+      "urls_with_content": 17167,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 1268208895,
-      "median_object_bytes": 68733,
-      "p95_object_bytes": 92304,
+      "bytes": 1268588968,
+      "median_object_bytes": 68732,
+      "p95_object_bytes": 92299,
       "known_bulk_gaps": []
     },
     {
@@ -291,7 +291,7 @@
       "non_content_captures": 52,
       "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026490,
+      "bytes": 6715026632,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136906,
+      "bytes": 193137397,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
@@ -341,13 +341,13 @@
     },
     {
       "host": "www.occ.gov",
-      "urls_discovered": 5297,
+      "urls_discovered": 5306,
       "urls_attempted": 15744,
       "urls_archived": 15721,
       "non_content_captures": 0,
       "urls_with_content": 15721,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3335566338,
+      "bytes": 3335567105,
       "median_object_bytes": 60519,
       "p95_object_bytes": 868712,
       "known_bulk_gaps": []
