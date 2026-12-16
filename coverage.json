@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:31:12.742351+00:00",
+  "generated_at": "2026-12-16T19:37:58.622611+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,15 +73,15 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9862,
-      "urls_attempted": 12401,
-      "urls_archived": 12343,
+      "urls_discovered": 9867,
+      "urls_attempted": 12405,
+      "urls_archived": 12347,
       "non_content_captures": 0,
-      "urls_with_content": 12343,
+      "urls_with_content": 12347,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3159853492,
-      "median_object_bytes": 108770,
-      "p95_object_bytes": 392247,
+      "bytes": 3160166968,
+      "median_object_bytes": 108769,
+      "p95_object_bytes": 392210,
       "known_bulk_gaps": []
     },
     {
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526581,
+      "bytes": 632526580,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -113,14 +113,14 @@
     {
       "host": "ncua.gov",
       "urls_discovered": 9531,
-      "urls_attempted": 9844,
-      "urls_archived": 9841,
+      "urls_attempted": 9847,
+      "urls_archived": 9844,
       "non_content_captures": 0,
-      "urls_with_content": 9841,
+      "urls_with_content": 9844,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3015701714,
-      "median_object_bytes": 61390,
-      "p95_object_bytes": 1088392,
+      "bytes": 3016066379,
+      "median_object_bytes": 61391,
+      "p95_object_bytes": 1088056,
       "known_bulk_gaps": []
     },
     {
@@ -178,12 +178,12 @@
     {
       "host": "vault.fbi.gov",
       "urls_discovered": 5522,
-      "urls_attempted": 10082,
-      "urls_archived": 10080,
+      "urls_attempted": 10083,
+      "urls_archived": 10081,
       "non_content_captures": 0,
-      "urls_with_content": 10080,
+      "urls_with_content": 10081,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 336223466,
+      "bytes": 336245827,
       "median_object_bytes": 21929,
       "p95_object_bytes": 22450,
       "known_bulk_gaps": []
@@ -291,7 +291,7 @@
       "non_content_captures": 52,
       "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026024,
+      "bytes": 6715026350,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,9 +321,9 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136493,
+      "bytes": 193123614,
       "median_object_bytes": 2520,
-      "p95_object_bytes": 101596,
+      "p95_object_bytes": 101563,
       "known_bulk_gaps": []
     },
     {
