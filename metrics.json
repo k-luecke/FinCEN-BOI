@@ -1,16 +1,16 @@
 {
   "access_restricted": 122,
-  "archived_content_urls": 153504,
+  "archived_content_urls": 153508,
   "archived_note": "archived_urls counts every URL with stored bytes; archived_content_urls excludes captures the challenge detector classified as bot challenges/interstitials/app shells (see recovery/)",
-  "archived_urls": 156050,
-  "attempted_urls": 159283,
+  "archived_urls": 156054,
+  "attempted_urls": 159287,
   "by_host": {
     "bsaaml.ffiec.gov": 102,
     "bsaefiling.fincen.gov": 145,
     "congress.gov": 48,
     "fincen.gov": 21,
     "gao.gov": 2,
-    "home.treasury.gov": 12697,
+    "home.treasury.gov": 12701,
     "judiciary.house.gov": 1097,
     "justice.gov": 2,
     "ncua.gov": 9851,
@@ -36,17 +36,17 @@
   },
   "by_provenance": {
     "CONGRESS": 17365,
-    "GOV-PUBLIC": 152467,
+    "GOV-PUBLIC": 152471,
     "WEB-ARCHIVE": 13373
   },
   "discovered_urls": 57598,
-  "durability_note": "not verified this run \u2014 see releases for durable copies",
-  "durably_archived_urls": 0,
-  "generated_at": "2026-12-16T19:37:55.290432+00:00",
+  "durability_note": "release assets verified this run",
+  "durably_archived_urls": 156054,
+  "generated_at": "2026-12-16T20:02:40.430006+00:00",
   "graph_entities": 1014,
   "graph_people": 345,
   "ledger_change_types": {
-    "ADDED": 145995,
+    "ADDED": 145999,
     "MODIFIED": 5880,
     "REMOVED": 547,
     "UNAVAILABLE": 3233,
@@ -59,17 +59,16 @@
   "ownership_bearing_documents": 767,
   "queue_states": {
     "ACCESS_RESTRICTED": 122,
-    "ARCHIVED": 151461,
-    "DISCOVERED": 4,
+    "ARCHIVED": 151465,
     "MANUAL_REVIEW": 1113,
     "NON_CONTENT_TECHNICAL_RESPONSE": 4584,
     "NOT_FOUND": 1461,
     "ROBOTS_DISALLOWED": 2,
     "TEMPORARY_ERROR": 540
   },
-  "queued_urls": 4,
+  "queued_urls": 0,
   "rate_limited": 0,
-  "raw_observations": 183205,
+  "raw_observations": 183209,
   "recovery": {
     "challenge_observations": 6297,
     "document_identity_coverage": {
@@ -98,10 +97,10 @@
   },
   "robots_disallowed": 2,
   "temporary_errors": 540,
-  "total_bytes": 48811801815,
-  "unique_objects": 164454,
+  "total_bytes": 48812086281,
+  "unique_objects": 164458,
   "unresolved_entities": 384,
   "validated_graph_edges": 1220,
   "verification_note": "objects are hash-verified at capture (verify.py) before manifests merge; periodic re-verification via verify-archive workflow",
-  "verified_objects": 164454
+  "verified_objects": 164458
 }
