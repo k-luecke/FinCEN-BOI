@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:37:58.622611+00:00",
+  "generated_at": "2026-12-17T16:01:54.431820+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -74,14 +74,14 @@
     {
       "host": "home.treasury.gov",
       "urls_discovered": 9867,
-      "urls_attempted": 12405,
-      "urls_archived": 12347,
+      "urls_attempted": 12409,
+      "urls_archived": 12351,
       "non_content_captures": 0,
-      "urls_with_content": 12347,
+      "urls_with_content": 12351,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3160166968,
-      "median_object_bytes": 108769,
-      "p95_object_bytes": 392210,
+      "bytes": 3160451434,
+      "median_object_bytes": 108764,
+      "p95_object_bytes": 392174,
       "known_bulk_gaps": []
     },
     {
@@ -157,7 +157,7 @@
       "non_content_captures": 0,
       "urls_with_content": 16961,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 1169368267,
+      "bytes": 1169368316,
       "median_object_bytes": 60377,
       "p95_object_bytes": 68003,
       "known_bulk_gaps": []
@@ -177,13 +177,13 @@
     },
     {
       "host": "vault.fbi.gov",
-      "urls_discovered": 5522,
+      "urls_discovered": 5526,
       "urls_attempted": 10083,
       "urls_archived": 10081,
       "non_content_captures": 0,
       "urls_with_content": 10081,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 336245827,
+      "bytes": 336245868,
       "median_object_bytes": 21929,
       "p95_object_bytes": 22450,
       "known_bulk_gaps": []
@@ -291,7 +291,7 @@
       "non_content_captures": 52,
       "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026350,
+      "bytes": 6715026355,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,9 +321,9 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193123614,
+      "bytes": 193136499,
       "median_object_bytes": 2520,
-      "p95_object_bytes": 101563,
+      "p95_object_bytes": 101596,
       "known_bulk_gaps": []
     },
     {
