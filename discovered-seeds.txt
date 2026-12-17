@@ -27281,6 +27281,7 @@ https://vault.fbi.gov/laquan-mcdonald/laquan-mcdonald-part-06/view|GOV-PUBLIC|va
 https://vault.fbi.gov/laquan-mcdonald/laquan-mcdonald-part-07/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/laquan-mcdonald/laquan-mcdonald-part-08/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/laquan-mcdonald/laquan-mcdonald-part-09/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/laquan-mcdonald/laquan-mcdonald-part-10/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/larry-ashbrook/Larry%20Ashbrook%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/larry-bell/larry-bell-part-01-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/larry-flynt/larry-flynt-part-01/view|GOV-PUBLIC|vault.fbi.gov
@@ -27517,6 +27518,7 @@ https://vault.fbi.gov/matt-gaetz/matt-gaetz-part-05/view|GOV-PUBLIC|vault.fbi.go
 https://vault.fbi.gov/matt-gaetz/matt-gaetz-part-06/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/matt-gaetz/matt-gaetz-part-07/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/matt-gaetz/matt-gaetz-part-08/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/matt-gaetz/matt-gaetz-part-09/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/matteo-valvo/matteo-valvo-part-01/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/matteo-valvo/matteo-valvo-part-02-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/matthew-ianniello/matthew-ianniello-part-01/view|GOV-PUBLIC|vault.fbi.gov
@@ -29995,6 +29997,8 @@ https://vault.fbi.gov/william-j.-clinton-foundation/William%20J.%20Clinton%20Fou
 https://vault.fbi.gov/william-j.-clinton-foundation/William%20J.%20Clinton%20Foundation%20Part%2002/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/william-j.-clinton-foundation/William%20J.%20Clinton%20Foundation%20Part%2003/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/william-j.-clinton-foundation/William%20J.%20Clinton%20Foundation%20Part%2004%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/william-j.-clinton-foundation/William%20J.%20Clinton%20Foundation%20Part%2004/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/william-j.-clinton-foundation/william-j.-clinton-foundation-part-05-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/william-john-janklow/William%20John%20Janklow%20Part%2001/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/william-john-janklow/William%20John%20Janklow%20Part%2002%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/william-kunstler/william-kunstler-final/view|GOV-PUBLIC|vault.fbi.gov
