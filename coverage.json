@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:01:54.431820+00:00",
+  "generated_at": "2026-12-18T15:56:41.296639+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -112,7 +112,7 @@
     },
     {
       "host": "ncua.gov",
-      "urls_discovered": 9531,
+      "urls_discovered": 9534,
       "urls_attempted": 9847,
       "urls_archived": 9844,
       "non_content_captures": 0,
@@ -177,13 +177,13 @@
     },
     {
       "host": "vault.fbi.gov",
-      "urls_discovered": 5526,
-      "urls_attempted": 10083,
-      "urls_archived": 10081,
+      "urls_discovered": 5528,
+      "urls_attempted": 10087,
+      "urls_archived": 10085,
       "non_content_captures": 0,
-      "urls_with_content": 10081,
+      "urls_with_content": 10085,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 336245868,
+      "bytes": 336334485,
       "median_object_bytes": 21929,
       "p95_object_bytes": 22450,
       "known_bulk_gaps": []
@@ -291,7 +291,7 @@
       "non_content_captures": 52,
       "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026355,
+      "bytes": 6715027384,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136499,
+      "bytes": 193136632,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
