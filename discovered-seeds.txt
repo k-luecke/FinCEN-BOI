@@ -17298,6 +17298,7 @@ https://ncua.gov/newsroom/press-release/2026/ncua-announces-eleventh-round-dereg
 https://ncua.gov/newsroom/press-release/2026/ncua-announces-fifth-round-deregulation-proposals|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-announces-final-rule-deregulation|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-announces-four-final-rules|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/press-release/2026/ncua-announces-four-final-rules-deregulation|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-announces-fourteenth-round-deregulation-proposals|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-announces-fourth-round-deregulation-proposals|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-announces-ninth-round-deregulation-proposals|GOV-PUBLIC|ncua.gov
@@ -17314,6 +17315,7 @@ https://ncua.gov/newsroom/press-release/2026/ncua-board-approves-11-final-rules-
 https://ncua.gov/newsroom/press-release/2026/ncua-board-approves-final-rule-dependent-care-and-board-member-reimbursement|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-approves-final-rule-vital-records-preservation|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-approves-final-rule-vital-records-preservation/catastrophic-act-preparedness-faqs|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-brokered-reciprocal-deposits-deregulation-strategic-plan-annual-performance-plan|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-proposed-dependent-care-reimbursement-rule-and-central-liquidity-facility-budget|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-regulatory-updates-share-insurance-fund-and-mid-year-budget|GOV-PUBLIC|ncua.gov
@@ -17745,6 +17747,7 @@ https://ncua.gov/newsroom/speech/2025/ncua-vice-chairman-kyle-s-hauptman-stateme
 https://ncua.gov/newsroom/speech/2026/chairman-hauptmans-remarks-flec-public-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/speech/2026/chairman-kyle-hauptmans-statement-ffiecs-proposed-revisions-camels-rating-system|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/speech/2026/ncua-chairman-john-crews-statements-2026-budget-hearing|GOV-PUBLIC|ncua.gov
+https://ncua.gov/newsroom/speech/2026/ncua-chairman-john-crews-statements-december-2026-ncua-board-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/speech/2026/ncua-chairman-kyle-s-hauptman-statements-april-2026-ncua-board-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/speech/2026/ncua-chairman-kyle-s-hauptman-statements-january-2026-ncua-board-meeting|GOV-PUBLIC|ncua.gov
 https://ncua.gov/newsroom/speech/2026/ncua-chairman-kyle-s-hauptman-statements-june-2026-ncua-board-meeting|GOV-PUBLIC|ncua.gov
@@ -25342,6 +25345,7 @@ https://vault.fbi.gov/arnold-palmer/Arnold%20Palmer%20Part%2001%20%28Final%29/vi
 https://vault.fbi.gov/art-modell/Art%20Modell%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/arthur-bell/Arthur%20Bell%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/arthur-kunkin/Arthur%20Kunkin%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/arthur-leo/arthur-leo-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/arthur-steinberg/arthur-steinberg-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/asa-alonso-allen/Asa%20Alonso%20Allen%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/asbury-howard/Asbury%20Howard%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
@@ -26195,6 +26199,7 @@ https://vault.fbi.gov/edwin-wilson-and-frank-terpil/edwin-wilson-and-frank-terpi
 https://vault.fbi.gov/edwin-wilson-and-frank-terpil/edwin-wilson-and-frank-terpil-part-56/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/edwin-wilson-and-frank-terpil/edwin-wilson-and-frank-terpil-part-57/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/edwin-wilson-and-frank-terpil/edwin-wilson-and-frank-terpil-part-58/view|GOV-PUBLIC|vault.fbi.gov
+https://vault.fbi.gov/edwin-wilson-and-frank-terpil/edwin-wilson-and-frank-terpil-part-59/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/elaine-parent/Elaine%20Parent%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/electronic-evidence-policy-guide-1388pg/electronic-evidence-policy-guide-1388pg-final/view|GOV-PUBLIC|vault.fbi.gov
 https://vault.fbi.gov/electronic-recordkeeping-certification-policy-guide-0800pg/Electronic%20Recordkeeping%20Certification%20Policy%20Guide%200800PG%20Part%2001%20%28Final%29/view|GOV-PUBLIC|vault.fbi.gov
