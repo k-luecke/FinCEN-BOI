@@ -6994,6 +6994,7 @@ https://home.treasury.gov/news/press-releases/sb0714|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0715|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0716|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0717|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0718|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -30467,6 +30468,8 @@ https://www.fdic.gov/consumer-resource-center/2026-10/empowering-learners-across
 https://www.fdic.gov/consumer-resource-center/2026-10/fomento-de-la-educacion-financiera-para-el-futuro|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/2026-11/introducing-updated-money-smart-small-business|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/2026-11/presentamos-la-version-actualizada-de-money-smart-para-pequenos|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/2026-12/como-los-estadounidenses-utilizan-el-sistema-bancario-de-los|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/2026-12/how-america-banks-insights-action|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/avoid-scams-while-shopping-online-bargains|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/back-school-financial-education-starts-families|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/2024-national-interagency-community-reinvestment-conference-new|GOV-PUBLIC|www.fdic.gov
@@ -30596,6 +30599,7 @@ https://www.fdic.gov/consumer-resource-center/events/financial-education-frontli
 https://www.fdic.gov/consumer-resource-center/events/future-bankers-and-financial-professionals-camp-ask-banker-session|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/heirs-property-and-community-land-trust-texas-protecting-property|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/helping-community-college-students-build-more-secure-financial|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/events/how-america-banks-connecting-household-banking-trends-financial|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/how-organizations-use-fdics-how-money-smart-are-you-tool-strengthen|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/importance-financial-education-veterans-and-their-families|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/joint-agencies-fdicfrbocc-present-economic-growth-and-regulatory|GOV-PUBLIC|www.fdic.gov
@@ -30787,6 +30791,7 @@ https://www.fdic.gov/news/board-matters/2026/board-meeting-2026-09-17-2closed|GO
 https://www.fdic.gov/news/board-matters/2026/board-meeting-2026-10-30-3notation|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/news/board-matters/2026/board-meeting-2026-11-17-3notation|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/news/board-matters/2026/board-meeting-2026-12-10-1open|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/news/board-matters/2026/board-meeting-2026-12-10-2closed|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/news/campaigns/know-your-risk/social-toolkit.html|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/news/disaster/fiona.html|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/news/disaster/florence.html|GOV-PUBLIC|www.fdic.gov
@@ -38315,6 +38320,7 @@ https://www.fincen.gov/news/news-releases/treasury-news-release-us-money-launder
 https://www.fincen.gov/news/news-releases/treasury-news-release-us-money-laundering-threat-assessment-released/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/treasury-notes-blog-culture-compliance-and-casinos|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/treasury-notes-blog-culture-compliance-and-casinos/|GOV-PUBLIC|www.fincen.gov
+https://www.fincen.gov/news/news-releases/treasury-press-release-fincen-analysis-reveals-319-billion-linked-identity-related-suspicious-activity/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-announces-key-regulations-and-legislation|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-announces-key-regulations-and-legislation/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/treasury-press-release-us-treasury-identifies-270-million-suspicious-activity|GOV-PUBLIC|www.fincen.gov
