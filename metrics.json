@@ -40,9 +40,9 @@
     "WEB-ARCHIVE": 13373
   },
   "discovered_urls": 57613,
-  "durability_note": "release assets verified this run",
-  "durably_archived_urls": 156069,
-  "generated_at": "2026-12-20T12:41:42.641069+00:00",
+  "durability_note": "not verified this run \u2014 see releases for durable copies",
+  "durably_archived_urls": 0,
+  "generated_at": "2026-12-20T15:26:18.755744+00:00",
   "graph_entities": 1014,
   "graph_people": 345,
   "ledger_change_types": {
@@ -59,9 +59,9 @@
   "ownership_bearing_documents": 767,
   "queue_states": {
     "ACCESS_RESTRICTED": 122,
-    "ARCHIVED": 151481,
+    "ARCHIVED": 151480,
     "MANUAL_REVIEW": 1113,
-    "NON_CONTENT_TECHNICAL_RESPONSE": 4583,
+    "NON_CONTENT_TECHNICAL_RESPONSE": 4584,
     "NOT_FOUND": 1461,
     "ROBOTS_DISALLOWED": 2,
     "TEMPORARY_ERROR": 540

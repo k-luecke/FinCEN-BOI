@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:09:37.323547+00:00",
+  "generated_at": "2026-12-20T15:26:22.330760+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -74,14 +74,14 @@
     {
       "host": "home.treasury.gov",
       "urls_discovered": 9868,
-      "urls_attempted": 12409,
-      "urls_archived": 12351,
+      "urls_attempted": 12410,
+      "urls_archived": 12352,
       "non_content_captures": 0,
-      "urls_with_content": 12351,
+      "urls_with_content": 12352,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3160451434,
-      "median_object_bytes": 108764,
-      "p95_object_bytes": 392174,
+      "bytes": 3160518280,
+      "median_object_bytes": 108762,
+      "p95_object_bytes": 392164,
       "known_bulk_gaps": []
     },
     {
@@ -219,14 +219,14 @@
     {
       "host": "www.fdic.gov",
       "urls_discovered": 5099,
-      "urls_attempted": 17171,
-      "urls_archived": 17167,
+      "urls_attempted": 17175,
+      "urls_archived": 17171,
       "non_content_captures": 0,
-      "urls_with_content": 17167,
+      "urls_with_content": 17171,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 1268588968,
-      "median_object_bytes": 68732,
-      "p95_object_bytes": 92299,
+      "bytes": 1268914644,
+      "median_object_bytes": 68733,
+      "p95_object_bytes": 92297,
       "known_bulk_gaps": []
     },
     {
@@ -273,14 +273,14 @@
     {
       "host": "www.fincen.gov",
       "urls_discovered": 6285,
-      "urls_attempted": 8268,
-      "urls_archived": 7580,
+      "urls_attempted": 8269,
+      "urls_archived": 7581,
       "non_content_captures": 0,
-      "urls_with_content": 7580,
+      "urls_with_content": 7581,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 981545629,
+      "bytes": 981563891,
       "median_object_bytes": 31572,
-      "p95_object_bytes": 419591,
+      "p95_object_bytes": 419417,
       "known_bulk_gaps": []
     },
     {
@@ -288,10 +288,10 @@
       "urls_discovered": 0,
       "urls_attempted": 7729,
       "urls_archived": 7673,
-      "non_content_captures": 51,
-      "urls_with_content": 7622,
+      "non_content_captures": 52,
+      "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715027041,
+      "bytes": 6715027048,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136251,
+      "bytes": 193136215,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
