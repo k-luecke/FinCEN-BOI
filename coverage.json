@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:26:22.330760+00:00",
+  "generated_at": "2026-12-21T19:25:28.691258+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,7 +73,7 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9868,
+      "urls_discovered": 9869,
       "urls_attempted": 12410,
       "urls_archived": 12352,
       "non_content_captures": 0,
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526580,
+      "bytes": 632526579,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -112,7 +112,7 @@
     },
     {
       "host": "ncua.gov",
-      "urls_discovered": 9534,
+      "urls_discovered": 9543,
       "urls_attempted": 9850,
       "urls_archived": 9847,
       "non_content_captures": 0,
@@ -272,7 +272,7 @@
     },
     {
       "host": "www.fincen.gov",
-      "urls_discovered": 6285,
+      "urls_discovered": 6287,
       "urls_attempted": 8269,
       "urls_archived": 7581,
       "non_content_captures": 0,
@@ -291,7 +291,7 @@
       "non_content_captures": 52,
       "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715027048,
+      "bytes": 6715026969,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136215,
+      "bytes": 193136226,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
@@ -341,7 +341,7 @@
     },
     {
       "host": "www.occ.gov",
-      "urls_discovered": 5306,
+      "urls_discovered": 5331,
       "urls_attempted": 15753,
       "urls_archived": 15730,
       "non_content_captures": 0,

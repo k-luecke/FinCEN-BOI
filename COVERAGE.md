@@ -1,6 +1,6 @@
 # Coverage report
 
-Generated 2026-12-20T15:26:22.330760+00:00 from committed inventory + manifest.
+Generated 2026-12-21T19:25:28.691258+00:00 from committed inventory + manifest.
 
 **Reading this table:** a host at the sitemap cap (5000 URLs/host) is bounded by *discovery budget*, not by the end of its collection — those rows are a first slice. Archive size is never a proxy for share-of-BOI preserved: the CTA-filed database is confidential and not publicly downloadable.
 
@@ -13,10 +13,10 @@ Generated 2026-12-20T15:26:22.330760+00:00 from committed inventory + manifest.
 | congress.gov | 0 | 3 | 0 | 0 | 0 | no | 0 | — | — |
 | fincen.gov | 0 | 9 | 6 | 0 | 6 | no | 199,724 | 32,778 | 35,808 |
 | gao.gov | 0 | 2 | 2 | 0 | 2 | no | 224,036 | 112,018 | 130,688 |
-| home.treasury.gov | 9,868 | 12,410 | 12,352 | 0 | 12,352 | YES — sitemap cap 5000/host | 3,160,518,280 | 108,762 | 392,164 |
-| judiciary.house.gov | 0 | 994 | 988 | 0 | 988 | no | 632,526,580 | 184,343 | 1,200,637 |
+| home.treasury.gov | 9,869 | 12,410 | 12,352 | 0 | 12,352 | YES — sitemap cap 5000/host | 3,160,518,280 | 108,762 | 392,164 |
+| judiciary.house.gov | 0 | 994 | 988 | 0 | 988 | no | 632,526,579 | 184,343 | 1,200,637 |
 | justice.gov | 0 | 2 | 2 | 0 | 2 | no | 635,168 | 317,584 | 528,113 |
-| ncua.gov | 9,534 | 9,850 | 9,847 | 0 | 9,847 | YES — sitemap cap 5000/host | 3,016,272,127 | 61,393 | 1,087,719 |
+| ncua.gov | 9,543 | 9,850 | 9,847 | 0 | 9,847 | YES — sitemap cap 5000/host | 3,016,272,127 | 61,393 | 1,087,719 |
 | occ.gov | 0 | 5 | 5 | 0 | 5 | no | 836,766 | 78,416 | 461,953 |
 | oig.treasury.gov | 143 | 297 | 297 | 0 | 297 | no | 166,568,613 | 43,583 | 2,653,779 |
 | oversight.house.gov | 5,000 | 17,101 | 16,961 | 0 | 16,961 | YES — sitemap cap 5000/host | 1,169,368,316 | 60,377 | 68,003 |
@@ -28,12 +28,12 @@ Generated 2026-12-20T15:26:22.330760+00:00 from committed inventory + manifest.
 | www.federalregister.gov | 327 | 789 | 327 | 0 | 327 | no | 1,711,043 | 4,341 | 8,261 |
 | www.federalreserve.gov | 0 | 17 | 15 | 0 | 15 | no | 1,326,205 | 82,878 | 146,236 |
 | www.ffiec.gov | 0 | 14 | 0 | 0 | 0 | no | 0 | — | — |
-| www.fincen.gov | 6,285 | 8,269 | 7,581 | 0 | 7,581 | YES — sitemap cap 5000/host | 981,563,891 | 31,572 | 419,417 |
-| www.gao.gov | 0 | 7,729 | 7,673 | 52 | 7,621 | no | 6,715,027,048 | 93,970 | 5,030,953 |
+| www.fincen.gov | 6,287 | 8,269 | 7,581 | 0 | 7,581 | YES — sitemap cap 5000/host | 981,563,891 | 31,572 | 419,417 |
+| www.gao.gov | 0 | 7,729 | 7,673 | 52 | 7,621 | no | 6,715,026,969 | 93,970 | 5,030,953 |
 | www.govinfo.gov | 509 | 18,337 | 18,318 | 0 | 18,318 | no | 16,424,408,101 | 45,656 | 1,022,814 |
-| www.justice.gov | 5,012 | 5,797 | 5,789 | 4,366 | 1,423 | YES — sitemap cap 5000/host | 193,136,215 | 2,520 | 101,596 |
+| www.justice.gov | 5,012 | 5,797 | 5,789 | 4,366 | 1,423 | YES — sitemap cap 5000/host | 193,136,226 | 2,520 | 101,596 |
 | www.ncua.gov | 0 | 6 | 6 | 0 | 6 | no | 1,139,213 | 73,871 | 591,447 |
-| www.occ.gov | 5,306 | 15,753 | 15,730 | 0 | 15,730 | YES — sitemap cap 5000/host | 3,344,327,714 | 60,520 | 869,557 |
+| www.occ.gov | 5,331 | 15,753 | 15,730 | 0 | 15,730 | YES — sitemap cap 5000/host | 3,344,327,714 | 60,520 | 869,557 |
 | www.sec.gov | 5,002 | 25,010 | 24,962 | 166 | 24,796 | YES — sitemap cap 5000/host | 12,125,044,306 | 56,093 | 742,776 |
 | www.treasury.gov | 0 | 602 | 95 | 0 | 95 | no | 10,978,323 | 110,609 | 186,860 |
 
