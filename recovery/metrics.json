@@ -31,7 +31,7 @@
     },
     "other": {
       "ACCESS_RESTRICTED": 18,
-      "NON_CONTENT_TECHNICAL_RESPONSE": 36
+      "NON_CONTENT_TECHNICAL_RESPONSE": 11
     },
     "sec": {
       "ACCESS_RESTRICTED": 1,
@@ -109,7 +109,7 @@
       "NON_CONTENT_TECHNICAL_RESPONSE": 1
     },
     "www.occ.gov": {
-      "NON_CONTENT_TECHNICAL_RESPONSE": 26
+      "NON_CONTENT_TECHNICAL_RESPONSE": 1
     },
     "www.sec.gov": {
       "ACCESS_RESTRICTED": 1,
@@ -120,18 +120,18 @@
       "NON_CONTENT_TECHNICAL_RESPONSE": 25
     }
   },
-  "challenge_observations": 6322,
-  "document_identities": 6322,
+  "challenge_observations": 6297,
+  "document_identities": 6297,
   "document_identity_coverage": {
     "ACCESS_RESTRICTED": 89,
     "ARCHIVED_CONTENT": 1,
-    "NON_CONTENT_TECHNICAL_RESPONSE": 1152,
+    "NON_CONTENT_TECHNICAL_RESPONSE": 1127,
     "RECOVERED_OFFICIAL_MIRROR": 327,
     "RECOVERED_WEB_ARCHIVE": 3334,
     "UNRESOLVED_CHALLENGE": 1419
   },
-  "generated_at": "2026-12-22T17:13:07.183194+00:00",
-  "identities_resolved": 5974,
+  "generated_at": "2026-12-23T16:51:51.201940+00:00",
+  "identities_resolved": 5950,
   "recovery_links": 3992,
   "recovery_links_by_method": {
     "federal_register_api": 327,
@@ -148,7 +148,7 @@
   "requested_url_coverage": {
     "ACCESS_RESTRICTED": 89,
     "ARCHIVED_CONTENT": 1,
-    "NON_CONTENT_TECHNICAL_RESPONSE": 1152,
+    "NON_CONTENT_TECHNICAL_RESPONSE": 1127,
     "RECOVERED_OFFICIAL_MIRROR": 327,
     "RECOVERED_WEB_ARCHIVE": 3334,
     "UNRESOLVED_CHALLENGE": 1419
@@ -171,10 +171,10 @@
     "ERROR_RESPONSE|http_status:403": 113,
     "UNKNOWN_RESPONSE|detection_mode:metadata_only|expected_document_got_html": 1048
   },
-  "unresolved": 2660,
+  "unresolved": 2635,
   "unresolved_by_tier": {
     "0": 159,
-    "1": 734,
-    "2": 1767
+    "1": 732,
+    "2": 1744
   }
 }
