@@ -15665,8 +15665,10 @@ https://ncua.gov/news/publication-search/central-liquidity-facility/may-2025-cen
 https://ncua.gov/news/publication-search/central-liquidity-facility/may-2026-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/november-2024-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/november-2025-central-liquidity-facility|GOV-PUBLIC|ncua.gov
+https://ncua.gov/news/publication-search/central-liquidity-facility/november-2026-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/october-2024-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/october-2025-central-liquid-facility|GOV-PUBLIC|ncua.gov
+https://ncua.gov/news/publication-search/central-liquidity-facility/october-2026-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/september-2024-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/september-2025-central-liquidity-facility|GOV-PUBLIC|ncua.gov
 https://ncua.gov/news/publication-search/central-liquidity-facility/september-2026-central-liquidity-facility|GOV-PUBLIC|ncua.gov
