@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:50:20.815288+00:00",
+  "generated_at": "2026-12-26T15:53:09.364070+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526581,
+      "bytes": 632526582,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -113,14 +113,14 @@
     {
       "host": "ncua.gov",
       "urls_discovered": 9548,
-      "urls_attempted": 9862,
-      "urls_archived": 9859,
+      "urls_attempted": 9864,
+      "urls_archived": 9861,
       "non_content_captures": 0,
-      "urls_with_content": 9859,
+      "urls_with_content": 9861,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3029820269,
-      "median_object_bytes": 61422,
-      "p95_object_bytes": 1101096,
+      "bytes": 3029942135,
+      "median_object_bytes": 61416,
+      "p95_object_bytes": 1101042,
       "known_bulk_gaps": []
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "host": "www.fdic.gov",
-      "urls_discovered": 5099,
+      "urls_discovered": 5103,
       "urls_attempted": 17175,
       "urls_archived": 17171,
       "non_content_captures": 0,
@@ -288,10 +288,10 @@
       "urls_discovered": 0,
       "urls_attempted": 7729,
       "urls_archived": 7673,
-      "non_content_captures": 51,
-      "urls_with_content": 7622,
+      "non_content_captures": 52,
+      "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026532,
+      "bytes": 6715026541,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1423,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136504,
+      "bytes": 193136493,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101596,
       "known_bulk_gaps": []
