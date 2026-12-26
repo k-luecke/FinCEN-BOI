@@ -30493,10 +30493,12 @@ https://www.fdic.gov/consumer-resource-center/2026-11/introducing-updated-money-
 https://www.fdic.gov/consumer-resource-center/2026-11/presentamos-la-version-actualizada-de-money-smart-para-pequenos|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/2026-12/como-los-estadounidenses-utilizan-el-sistema-bancario-de-los|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/2026-12/how-america-banks-insights-action|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/2026-12/review-your-banking-needs-year-ahead|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/avoid-scams-while-shopping-online-bargains|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/back-school-financial-education-starts-families|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/2024-national-interagency-community-reinvestment-conference-new|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/advancing-financial-capability-veterans-military-families|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/events/advancing-financial-stability-through-eitc-awareness-and-tax-time|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/banking-connecticut-insured-account-access-savings-initiatives|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/banking-connecticut-insured-account-access-savings-initiatives-0|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/building-financial-empowerment-through-school-and-bank-partnerships|GOV-PUBLIC|www.fdic.gov
@@ -30553,6 +30555,7 @@ https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-expanding-vita-p
 https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-fall-aei-forum-promote-increased-banking-access-los|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-financial-institution-roundtable-intersection-health-and|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-financing-future-rural-minnesota-small-business-and|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-forum-californias-inland-empire-expand-free-tax-filing|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-forum-promote-banking-access-through-financial-education|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-forum-promoting-savings-and-credit-building-secure|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/fdic-hosts-houston-alliance-economic-inclusion-pathways-capital-and|GOV-PUBLIC|www.fdic.gov
@@ -30630,6 +30633,7 @@ https://www.fdic.gov/consumer-resource-center/events/leveraging-bank-nonprofit-a
 https://www.fdic.gov/consumer-resource-center/events/leveraging-fdic-money-smart-promote-financial-education|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/los-angeles-tri-annual-alliance-economic-inclusion-forum-disaster|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/low-income-housing-tax-credit-lihtc-101-bankers-wisconsin|GOV-PUBLIC|www.fdic.gov
+https://www.fdic.gov/consumer-resource-center/events/mobilize-2027-tax-season-drive-banking-access-through-vita|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/money-smart-back-school-town-hall-featuring-educators-using-fdic|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/money-smart-moves-banker-led-strategies-financial-education-and|GOV-PUBLIC|www.fdic.gov
 https://www.fdic.gov/consumer-resource-center/events/money-smart-small-business-mssb-town-hall-preview-upcoming-updates|GOV-PUBLIC|www.fdic.gov
