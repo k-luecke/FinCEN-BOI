@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:36:42.081716+00:00",
+  "generated_at": "2026-12-28T20:18:11.174202+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526583,
+      "bytes": 632526582,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -288,10 +288,10 @@
       "urls_discovered": 0,
       "urls_attempted": 7729,
       "urls_archived": 7673,
-      "non_content_captures": 51,
-      "urls_with_content": 7622,
+      "non_content_captures": 52,
+      "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026541,
+      "bytes": 6715026592,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -306,7 +306,7 @@
       "non_content_captures": 0,
       "urls_with_content": 18319,
       "ceiling_hit": "no",
-      "bytes": 16426976431,
+      "bytes": 16426976509,
       "median_object_bytes": 45656,
       "p95_object_bytes": 1026245,
       "known_bulk_gaps": [
@@ -316,14 +316,14 @@
     {
       "host": "www.justice.gov",
       "urls_discovered": 5013,
-      "urls_attempted": 5797,
-      "urls_archived": 5789,
+      "urls_attempted": 5798,
+      "urls_archived": 5790,
       "non_content_captures": 4366,
-      "urls_with_content": 1423,
+      "urls_with_content": 1424,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193136500,
+      "bytes": 193273682,
       "median_object_bytes": 2520,
-      "p95_object_bytes": 101596,
+      "p95_object_bytes": 101604,
       "known_bulk_gaps": []
     },
     {
