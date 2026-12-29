@@ -6999,6 +6999,7 @@ https://home.treasury.gov/news/press-releases/sb0718|GOV-PUBLIC|home.treasury.go
 https://home.treasury.gov/news/press-releases/sb0719|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0720|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sb0721|GOV-PUBLIC|home.treasury.gov
+https://home.treasury.gov/news/press-releases/sb0722|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0004|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0013|GOV-PUBLIC|home.treasury.gov
 https://home.treasury.gov/news/press-releases/sm0014|GOV-PUBLIC|home.treasury.gov
@@ -37829,6 +37830,7 @@ https://www.fincen.gov/news/news-releases/former-chief-compliance-officer-joins-
 https://www.fincen.gov/news/news-releases/former-chief-compliance-officer-joins-fincen-staff/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/frequently-asked-questions-regarding-customer-due-diligence-requirements|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/frequently-asked-questions-regarding-customer-due-diligence-requirements/|GOV-PUBLIC|www.fincen.gov
+https://www.fincen.gov/news/news-releases/frequently-asked-questions-regarding-service-disruption/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/ftc-news-release-ftc-charges-marketers-billing-consumers-without-their-consent|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/ftc-news-release-ftc-charges-marketers-billing-consumers-without-their-consent/|GOV-PUBLIC|www.fincen.gov
 https://www.fincen.gov/news/news-releases/futures-commission-merchants-and-introducing-brokers-commodities-required-report|GOV-PUBLIC|www.fincen.gov
