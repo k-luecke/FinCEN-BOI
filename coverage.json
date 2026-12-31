@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:17:11.894729+00:00",
+  "generated_at": "2026-12-31T17:30:01.152965+00:00",
   "discovery_ceilings": {
     "sitemap_urls_per_host": 5000,
     "sitemap_fetches_per_host": 50,
@@ -73,15 +73,15 @@
     },
     {
       "host": "home.treasury.gov",
-      "urls_discovered": 9874,
-      "urls_attempted": 12415,
-      "urls_archived": 12357,
+      "urls_discovered": 9875,
+      "urls_attempted": 12416,
+      "urls_archived": 12358,
       "non_content_captures": 0,
-      "urls_with_content": 12357,
+      "urls_with_content": 12358,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 3160872045,
-      "median_object_bytes": 108753,
-      "p95_object_bytes": 392118,
+      "bytes": 3160964686,
+      "median_object_bytes": 108752,
+      "p95_object_bytes": 392109,
       "known_bulk_gaps": []
     },
     {
@@ -92,7 +92,7 @@
       "non_content_captures": 0,
       "urls_with_content": 988,
       "ceiling_hit": "no",
-      "bytes": 632526583,
+      "bytes": 632526508,
       "median_object_bytes": 184343,
       "p95_object_bytes": 1200637,
       "known_bulk_gaps": []
@@ -218,7 +218,7 @@
     },
     {
       "host": "www.fdic.gov",
-      "urls_discovered": 5103,
+      "urls_discovered": 5104,
       "urls_attempted": 17179,
       "urls_archived": 17175,
       "non_content_captures": 0,
@@ -272,7 +272,7 @@
     },
     {
       "host": "www.fincen.gov",
-      "urls_discovered": 6289,
+      "urls_discovered": 6290,
       "urls_attempted": 8273,
       "urls_archived": 7585,
       "non_content_captures": 0,
@@ -288,10 +288,10 @@
       "urls_discovered": 0,
       "urls_attempted": 7729,
       "urls_archived": 7673,
-      "non_content_captures": 51,
-      "urls_with_content": 7622,
+      "non_content_captures": 52,
+      "urls_with_content": 7621,
       "ceiling_hit": "no",
-      "bytes": 6715026557,
+      "bytes": 6715026562,
       "median_object_bytes": 93970,
       "p95_object_bytes": 5030953,
       "known_bulk_gaps": [
@@ -321,7 +321,7 @@
       "non_content_captures": 4366,
       "urls_with_content": 1424,
       "ceiling_hit": "YES \u2014 sitemap cap 5000/host",
-      "bytes": 193274551,
+      "bytes": 193274019,
       "median_object_bytes": 2520,
       "p95_object_bytes": 101604,
       "known_bulk_gaps": []
